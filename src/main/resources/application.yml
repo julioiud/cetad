@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: app
+
+  datasource:
+    url: jdbc:postgresql://localhost:54322/fac
+    username: cetad
+    password: admin
+  jpa:
+    generate-ddl: true
+    hibernate:
+      ddl-auto: update
+  cloud:
+    decrypt-environment-post-processor:
+      enabled
+  jackson:
+    date-format: yyyy-MM-dd'T'HH:mm:ss
+    time-zone: UTC
+    deserialization:
+      fail-on-unknown-properties: false
+
+jwt:
+  secret: 11d8433ad8b7780bafa9e67d680355038d0f10378d9802564d458da145872f98
+  expiration: 86400000
